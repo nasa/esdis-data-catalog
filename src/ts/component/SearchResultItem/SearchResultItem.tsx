@@ -111,7 +111,7 @@ interface SearchResultItemProps {
 const EARTHDATA_CENTERS_BASE_URL = 'https://www.earthdata.nasa.gov/centers'
 
 const daacSlugMap: Record<string, string> = {
-  AFDRC: 'afdrc',
+  SDRC: 'sdrc',
   ASDC: 'asdc-daac',
   ASF: 'asf-daac',
   ATMOSPHERE: 'atmosphere-sips',
