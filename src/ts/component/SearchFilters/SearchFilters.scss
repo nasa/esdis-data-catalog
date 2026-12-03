@@ -294,8 +294,15 @@
   }
 
   .hzn-search-result__doi-link {
-    color: #77777A;
-  }
+      color: #77777A;
+      display: inline-block;
+      max-width: 100%;
+      overflow: hidden;
+      padding-bottom: 0.25rem;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      vertical-align: bottom;
+    }
 
   .hzn-search-result__shortname-version-doi {
     color: #77777A;

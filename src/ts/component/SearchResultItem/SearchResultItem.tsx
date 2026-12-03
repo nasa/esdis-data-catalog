@@ -111,7 +111,7 @@ interface SearchResultItemProps {
 const EARTHDATA_CENTERS_BASE_URL = 'https://www.earthdata.nasa.gov/centers'
 
 const daacSlugMap: Record<string, string> = {
-  AFDRC: 'afdrc',
+  SDRC: 'sdrc',
   ASDC: 'asdc-daac',
   ASF: 'asf-daac',
   ATMOSPHERE: 'atmosphere-sips',
@@ -455,7 +455,7 @@ export const SearchResultItem: React.FC<SearchResultItemProps> = ({ metadata }) 
             {shortnameVersion && (shortnameVersion)}
             {
               doi && (
-                <a className="hzn-link hzn-link--external hzn-search-result__doi-link" href={doi.link}>{doi.text}</a>
+                <a className="hzn-link hzn-search-result__doi-link" href={doi.link}>{doi.text}</a>
               )
             }
           </div>
