@@ -294,25 +294,15 @@
   }
 
   .hzn-search-result__doi-link {
-    color: #77777A;
-    display: inline-block;
-    max-width: 100%;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-    vertical-align: bottom;
-    border-bottom: none;
-    text-decoration: underline dashed currentColor;
-    text-decoration-thickness: 1px;
-    text-underline-offset: 0.125rem;
-
-    &:hover {
-      border-bottom: none;
-      text-decoration: underline solid currentColor;
-      text-decoration-thickness: 1px;
-      text-underline-offset: 0.125rem;
+      color: #77777A;
+      display: inline-block;
+      max-width: 100%;
+      overflow: hidden;
+      padding-bottom: 0.25rem;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      vertical-align: bottom;
     }
-  }
 
   .hzn-search-result__shortname-version-doi {
     color: #77777A;
